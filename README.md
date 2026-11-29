@@ -31,4 +31,4 @@ Python · Bash · n8n · LLM APIs (OpenAI, Claude) · Burp Suite · Nmap · Meta
 
 ---
 
-📩 **Want an AI agent for your business?** → [luzwar.com](https://luzwar.com) · mehdi@luzwar.com
+📩 **Want an AI agent for your business?** → [luzwar.com](https://luzwar.com) · mehdi@luzwar.com · [LinkedIn](https://www.linkedin.com/in/muhammad-muntazir-mehdi-99529229b/)
